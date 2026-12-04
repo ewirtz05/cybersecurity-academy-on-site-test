@@ -1,4 +1,4 @@
 #!/bin/bash
-echo Analyst: whoami
-echo Machine: hostname
-echo Date: date
+echo Analyst: $(whoami)
+echo Machine: $(hostname)
+echo Date: $(date)
