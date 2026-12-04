@@ -1,4 +1,4 @@
 #!/bin/bash
-whoami
-hostname
-date
+echo Analyst: whoami
+echo Machine: hostname
+echo Date: date
